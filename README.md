@@ -11,7 +11,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![License](https://img.shields.io/badge/License-GPL%20v3-blue?style=flat-square&logo=gnu&logoColor=white)](LICENSE.txt)
+[![License](https://img.shields.io/badge/License-AGPL%20v3-blue?style=flat-square&logo=gnu&logoColor=white)](LICENSE.txt)
 [![GitHub](https://img.shields.io/badge/GitHub-AllastorV-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AllastorV)
 
 **[English](#english) | [Türkçe](#turkce)**
